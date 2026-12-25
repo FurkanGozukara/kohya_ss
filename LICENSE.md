@@ -1,3 +1,17 @@
+## SECourses notice
+
+The parts of this repository that SECourses made (app interface, installers, presets, scripts and other additions) must be used
+together with the related Patreon post:
+https://www.patreon.com/posts/110879657
+
+For any other use of these parts, ask first through the About page:
+https://furkangozukara.com/about/
+
+Everything that comes from the original project (https://github.com/bmaltais/kohya_ss)
+stays under the original text below, which is unchanged.
+
+---
+
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
